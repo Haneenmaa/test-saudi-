@@ -1,19 +1,9 @@
 <?php
-$servername = "localhost";
-$username = "root";
-$password = "";
-$dbname = "saudi_discovery"; 
+$servername = "localhost"; // غالباً يبقى هكذا في نيم تشيب
+$username = "Hanezwre"; 
+$password = "HaneRazSara"; 
+$dbname = "اhanezwre_saudi_discovery"; 
 
-$conn = mysqli_connect($servername, $username, $password, $dbname, 3307);
-
-if (!$conn) {
-    die("فشل الاتصال بقاعدة البيانات: " . mysqli_connect_error());
-}
-
-mysqli_set_charset($conn, "utf8");
-
-if (session_status() === PHP_SESSION_NONE) {
-    session_start();
-}
-
+// الربط (بدون بورت 3307 لأن السيرفرات تستخدم 3306)
+$conn = mysqli_connect($servername, $username, $password, $dbname); 
 ?>
